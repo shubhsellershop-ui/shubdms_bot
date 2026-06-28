@@ -9,10 +9,6 @@ ADMIN_TG_ID = int(os.environ.get("ADMIN_TG_ID", "0"))
 UPI_ID = os.environ.get("UPI_ID", "your-upi@upi")
 BOT_USERNAME = os.environ.get("BOT_USERNAME", "")
 
-# Gmail credentials for FamPay auto-pay verification
-GMAIL_ADDRESS = os.environ.get("GMAIL_ADDRESS", "")
-GMAIL_APP_PASSWORD = os.environ.get("GMAIL_APP_PASSWORD", "")
-
 BASE_DIR = os.path.dirname(__file__)
 SESSIONS_DIR = os.path.join(BASE_DIR, "sessions")
 DATA_DIR = os.path.join(BASE_DIR, "data")
